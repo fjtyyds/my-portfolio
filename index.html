@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>毛毛 · 个人作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">毛毛<span class="logo-dot">.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#projects">我的项目</a></li>
+        <li><a href="#contact">联系我</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 页面主体内容 -->
+  <main>
+    <!-- 英雄区：名字 + 自我介绍 + 按钮 -->
+    <section id="home" class="hero">
+      <p class="hero-tagline">你好，我是</p>
+      <h1>毛毛</h1>
+      <p class="hero-subtitle">一名正在学习前端开发的初学者，喜欢用 HTML、CSS 和 JavaScript 把想法变成看得见的网页。目前正在打造自己的第一份作品集，希望在这里记录我的成长。</p>
+      <a href="#projects" class="btn">查看我的项目</a>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section">
+      <h2>关于我</h2>
+      <p>我是一名前端开发爱好者，刚刚开始系统学习网页开发。我喜欢研究界面设计，也享受把一个功能从零写出来的过程。除了写代码，我还喜欢阅读和摄影，希望以后能做出既好看又好用的产品。</p>
+    </section>
+
+    <!-- 项目展示区：3 个项目卡片 -->
+    <section id="projects" class="section">
+      <h2>我的项目</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <div class="card-icon">📝</div>
+          <h3>待办清单应用</h3>
+          <p>一个可以添加、勾选和删除任务的待办清单，用本地存储记住你的记录，练习 DOM 操作和数组处理。</p>
+          <span class="tag">HTML / CSS / JavaScript</span>
+        </article>
+        <article class="card">
+          <div class="card-icon">🌤️</div>
+          <h3>天气查询小工具</h3>
+          <p>输入城市名称就能查看当地实时天气，学习如何调用公开 API，并把拿到的数据展示在页面上。</p>
+          <span class="tag">JavaScript / API</span>
+        </article>
+        <article class="card">
+          <div class="card-icon">📖</div>
+          <h3>个人日记本</h3>
+          <p>一个用本地存储保存文字的简易日记本，支持写日记、查看历史记录，练习表单处理和页面交互。</p>
+          <span class="tag">HTML / CSS / JavaScript</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- 联系区 -->
+    <section id="contact" class="section">
+      <h2>联系我</h2>
+      <p>如果你对我的项目感兴趣，或者想和我交流学习心得，欢迎给我留言，也可以直接发邮件：</p>
+      <a class="contact-email" href="mailto:3564045476@qq.com">3564045476@qq.com</a>
+
+      <form class="contact-form" id="contact-form" action="https://formsubmit.co/ajax/3564045476@qq.com" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="作品集新留言">
+        <input type="hidden" name="_captcha" value="false">
+        <div class="form-group">
+          <label for="name">姓名</label>
+          <input type="text" id="name" name="name" placeholder="你的名字" required>
+          <p class="error-msg" id="name-error"></p>
+        </div>
+        <div class="form-group">
+          <label for="email">邮箱</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <p class="error-msg" id="email-error"></p>
+        </div>
+        <div class="form-group">
+          <label for="message">留言</label>
+          <textarea id="message" name="message" rows="4" placeholder="想对我说点什么？" required></textarea>
+          <p class="error-msg" id="message-error"></p>
+        </div>
+        <button type="submit" class="btn form-btn" id="submit-btn">发送留言</button>
+        <p class="form-success" id="form-success" hidden>✓ 提交成功！我会尽快回复你。</p>
+        <p class="form-error" id="form-error" hidden>发送失败，请稍后重试，或直接发邮件到 3564045476@qq.com。</p>
+      </form>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer>
+    <p>© <span id="year"></span> 毛毛 · 用代码记录成长</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
