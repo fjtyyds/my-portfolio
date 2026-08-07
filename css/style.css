@@ -508,3 +508,282 @@ footer {
     padding: 12px 20px;
   }
 }
+
+/* ===== 界面优化 v2 ===== */
+
+/* 区块节奏 */
+.section {
+  padding: 96px 24px;
+}
+
+/* 区块标题 */
+.section h2 {
+  margin-bottom: 44px;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.section h2::after {
+  width: 64px;
+  height: 4px;
+  margin-top: 16px;
+}
+
+/* ===== 英雄区 ===== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 150px 24px 130px;
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.hero-orb-1 {
+  width: 340px;
+  height: 340px;
+  top: -120px;
+  left: -80px;
+  background: radial-gradient(circle, var(--accent), transparent 70%);
+}
+
+.hero-orb-2 {
+  width: 420px;
+  height: 420px;
+  right: -140px;
+  bottom: -160px;
+  background: radial-gradient(circle, #a78bfa, transparent 70%);
+}
+
+.hero-badge {
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--accent);
+  background: linear-gradient(160deg, rgba(56, 189, 248, 0.14), rgba(56, 189, 248, 0.04));
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 50%;
+  box-shadow: 0 0 0 8px rgba(56, 189, 248, 0.06), 0 14px 34px rgba(56, 189, 248, 0.18);
+}
+
+.hero-tagline {
+  letter-spacing: 6px;
+}
+
+.hero h1 {
+  font-size: 3.6rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-ghost {
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+.btn-ghost:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  box-shadow: none;
+  transform: translateY(-2px);
+}
+
+/* ===== 关于我 ===== */
+.about-card {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 36px;
+  display: flex;
+  gap: 36px;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text p {
+  margin: 0 0 12px;
+  font-size: 1.02rem;
+  text-align: left;
+  color: var(--muted);
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.about-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 220px;
+  justify-content: center;
+}
+
+.chip {
+  padding: 7px 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: 999px;
+}
+
+/* ===== 作品集区域：小工具与作品集区分 ===== */
+.project-group-title {
+  font-size: 1.05rem;
+  letter-spacing: 3px;
+}
+
+.featured-group {
+  margin-top: 60px;
+}
+
+.featured-card {
+  position: relative;
+  padding: 42px 36px;
+  background:
+    linear-gradient(150deg, rgba(56, 189, 248, 0.12), rgba(56, 189, 248, 0.02) 55%),
+    var(--card);
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  box-shadow: 0 18px 48px rgba(56, 189, 248, 0.12);
+}
+
+.featured-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(56, 189, 248, 0.7);
+  box-shadow: 0 22px 54px rgba(56, 189, 248, 0.18);
+}
+
+.featured-badge {
+  position: absolute;
+  top: -15px;
+  left: 28px;
+  padding: 6px 18px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #0f172a;
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(56, 189, 248, 0.35);
+}
+
+.featured-body {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.featured-body .card-icon {
+  flex-shrink: 0;
+  font-size: 3rem;
+}
+
+.featured-content h3 {
+  margin-bottom: 10px;
+  font-size: 1.35rem;
+}
+
+.featured-content p {
+  margin-bottom: 14px;
+  font-size: 0.98rem;
+  color: var(--muted);
+}
+
+/* ===== 联系区 ===== */
+#contact {
+  background:
+    radial-gradient(ellipse at top, rgba(56, 189, 248, 0.08), transparent 60%),
+    var(--bg-soft);
+}
+
+.contact-item {
+  padding: 30px 20px;
+}
+
+.contact-icon-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+}
+
+/* ===== 页脚 ===== */
+footer {
+  padding: 40px 24px 34px;
+  border-top: 1px solid var(--border);
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  font-size: 0.88rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+/* 小屏幕适配（v2） */
+@media (max-width: 820px) {
+  .hero {
+    padding: 120px 20px 100px;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .about-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 22px;
+  }
+
+  .about-text p {
+    text-align: center;
+  }
+
+  .featured-body {
+    flex-direction: column;
+  }
+
+  .featured-badge {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
