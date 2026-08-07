@@ -267,6 +267,50 @@ header.scrolled {
   color: var(--accent);
 }
 
+/* 项目分组 */
+.project-group {
+  margin-bottom: 56px;
+}
+
+.project-group:last-child {
+  margin-bottom: 0;
+}
+
+.project-group-title {
+  margin: 0 0 22px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+  color: var(--accent);
+}
+
+/* 卡片内的外链按钮 */
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.card-link-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.card-link-btn:hover {
+  color: #0f172a;
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+}
+
 /* ===== 联系区 ===== */
 #contact {
   max-width: none; /* 让联系区横跨整个页面宽度 */

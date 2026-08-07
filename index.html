@@ -41,30 +41,46 @@
       <p>我是一名前端开发爱好者，刚刚开始系统学习网页开发。我喜欢研究界面设计，也享受把一个功能从零写出来的过程。除了写代码，我还喜欢阅读和摄影，希望以后能做出既好看又好用的产品。</p>
     </section>
 
-    <!-- 项目展示区：3 个项目卡片 -->
+    <!-- 项目展示区：小工具 + 我的项目 -->
     <section id="projects" class="section">
       <h2>我的项目</h2>
-      <div class="projects-grid">
-        <a class="card card-link" href="todo.html">
-          <div class="card-icon">📝</div>
-          <h3>待办清单应用</h3>
-          <p>一个可以添加、勾选和删除任务的待办清单，用本地存储记住你的记录，练习 DOM 操作和数组处理。</p>
-          <span class="tag">HTML / CSS / JavaScript</span>
-          <span class="card-cta">打开应用 →</span>
-        </a>
-        <a class="card card-link" href="weather.html">
-          <div class="card-icon">🌤️</div>
-          <h3>天气查询小工具</h3>
-          <p>输入城市名称或使用定位，就能查看当地实时天气和未来 7 天预报，学习如何调用公开 API 并把数据展示在页面上。</p>
-          <span class="tag">JavaScript / API</span>
-          <span class="card-cta">打开应用 →</span>
-        </a>
-        <article class="card">
-          <div class="card-icon">📖</div>
-          <h3>个人日记本</h3>
-          <p>一个用本地存储保存文字的简易日记本，支持写日记、查看历史记录，练习表单处理和页面交互。</p>
-          <span class="tag">HTML / CSS / JavaScript</span>
-        </article>
+
+      <!-- 小工具 -->
+      <div class="project-group">
+        <h3 class="project-group-title">小工具</h3>
+        <div class="projects-grid">
+          <a class="card card-link" href="todo.html">
+            <div class="card-icon">📝</div>
+            <h3>待办清单应用</h3>
+            <p>一个可以添加、勾选和删除任务的待办清单，用本地存储记住你的记录，练习 DOM 操作和数组处理。</p>
+            <span class="tag">HTML / CSS / JavaScript</span>
+            <span class="card-cta">打开应用 →</span>
+          </a>
+          <a class="card card-link" href="weather.html">
+            <div class="card-icon">🌤️</div>
+            <h3>天气查询小工具</h3>
+            <p>输入城市名称或使用定位，就能查看当地实时天气和未来 7 天预报，学习如何调用公开 API 并把数据展示在页面上。</p>
+            <span class="tag">JavaScript / API</span>
+            <span class="card-cta">打开应用 →</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 我的项目 -->
+      <div class="project-group">
+        <h3 class="project-group-title">我的项目</h3>
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3>个人作品集网站</h3>
+            <p>你现在看到的这个网站，用 HTML、CSS 和 JavaScript 从零搭建，通过 GitHub Actions 自动部署到 GitHub Pages，包含小工具、项目展示和联系表单。</p>
+            <span class="tag">HTML / CSS / JavaScript / GitHub Pages</span>
+            <div class="card-links">
+              <a class="card-link-btn" href="https://github.com/fjtyyds/my-portfolio" target="_blank" rel="noopener">GitHub 仓库 →</a>
+              <a class="card-link-btn" href="https://fjtyyds.github.io/my-portfolio/" target="_blank" rel="noopener">在线预览 →</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
