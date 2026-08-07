@@ -844,6 +844,12 @@ footer {
   border-radius: 14px;
 }
 
+/* 两个工具卡片占满外框（两列等宽） */
+.tools-box .projects-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
 /* 作品集卡片：金色描边与光晕 */
 .featured-card {
   border-color: rgba(232, 200, 126, 0.42);
@@ -895,5 +901,9 @@ footer {
 @media (max-width: 820px) {
   .tools-box {
     padding: 16px 12px;
+  }
+
+  .tools-box .projects-grid {
+    grid-template-columns: 1fr;
   }
 }
