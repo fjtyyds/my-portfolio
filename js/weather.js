@@ -52,8 +52,23 @@ function getWeatherInfo(code) {
   return WEATHER_CODES[code] || { text: "未知", icon: "🌡️" };
 }
 
-// 1. 地理编码：把城市名转成经纬度
-async function searchCity(name) {
+// 常见的行政区后缀：搜“北京市”查不到时，去掉后缀再试一次
+const ADMIN_SUFFIXES = ["省", "市", "区", "县", "自治州", "自治县", "地区", "盟", "特别行政区"];
+
+function cleanCityName(name) {
+  for (const suffix of ADMIN_SUFFIXES) {
+    if (name.length > suffix.length && name.endsWith(suffix)) {
+      return name.slice(0, -suffix.length);
+    }
+  }
+  return name;
+}
+
+function isChinese(text) {
+  return /[\u4e00-\u9fff]/.test(text);
+}
+
+async function geocode(name) {
   const params = new URLSearchParams({
     name: name,
     count: 5,
@@ -62,9 +77,33 @@ async function searchCity(name) {
   });
   const res = await fetch(`${GEOCODING_URL}?${params.toString()}`);
   if (!res.ok) throw new Error("network");
-  const data = await res.json();
-  if (!data.results || data.results.length === 0) throw new Error("notfound");
-  return data.results[0];
+  return res.json();
+}
+
+// 1. 地理编码：把城市名转成经纬度
+async function searchCity(name) {
+  const allResults = [];
+
+  // 先用完整名称查询
+  const data = await geocode(name);
+  if (data.results && data.results.length > 0) allResults.push(...data.results);
+
+  // 查不到时去掉“市/区/县/省”等后缀再查一次
+  const cleaned = cleanCityName(name);
+  if (cleaned !== name) {
+    const data2 = await geocode(cleaned);
+    if (data2.results && data2.results.length > 0) allResults.push(...data2.results);
+  }
+
+  if (allResults.length === 0) throw new Error("notfound");
+
+  // 中文输入时优先选择中国的城市，避免匹配到同名外国地点
+  if (isChinese(name)) {
+    const chinaResult = allResults.find((result) => result.country === "中国");
+    if (chinaResult) return chinaResult;
+  }
+
+  return allResults[0];
 }
 
 // 2. 查询天气：用经纬度获取实时天气 + 未来 7 天预报
