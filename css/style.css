@@ -358,6 +358,13 @@ a.contact-item:hover {
   font-size: 2rem;
 }
 
+.contact-icon-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
 .contact-label {
   font-size: 0.9rem;
   color: var(--muted);
