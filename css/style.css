@@ -737,3 +737,163 @@ footer {
     flex-direction: column;
   }
 }
+
+/* ===== 原神风格主题 v3 ===== */
+:root {
+  --gold: #e8c87e;
+  --gold-deep: #c9a45c;
+  --gold-soft: rgba(232, 200, 126, 0.12);
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+}
+
+/* 标题改用衬线字体，更有幻想感 */
+.logo,
+.hero h1,
+.section h2,
+.card h3,
+.featured-content h3 {
+  font-family: var(--font-display);
+}
+
+/* 主按钮：金色 */
+.btn {
+  color: #241a08;
+  background: linear-gradient(135deg, #f2d68a, #c9a45c);
+  box-shadow: 0 8px 24px rgba(232, 200, 126, 0.28);
+}
+
+.btn:hover {
+  box-shadow: 0 12px 30px rgba(232, 200, 126, 0.4);
+}
+
+.btn-ghost {
+  color: var(--gold);
+  background: transparent;
+  border: 1px solid rgba(232, 200, 126, 0.35);
+  box-shadow: none;
+}
+
+.btn-ghost:hover {
+  color: #241a08;
+  background: linear-gradient(135deg, #f2d68a, #c9a45c);
+  border-color: transparent;
+  box-shadow: none;
+}
+
+/* 英雄区 */
+.hero h1 {
+  background: linear-gradient(135deg, #ffffff, #f2d68a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-tagline {
+  color: var(--gold);
+}
+
+.hero-orb-2 {
+  background: radial-gradient(circle, #f2d68a, transparent 70%);
+}
+
+.hero-star {
+  position: absolute;
+  color: var(--gold);
+  font-size: 15px;
+  opacity: 0;
+  animation: star-twinkle 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes star-twinkle {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translateY(0) scale(0.7);
+  }
+  50% {
+    opacity: 0.85;
+    transform: translateY(-10px) scale(1);
+  }
+}
+
+/* 区块标题：金色装饰线 */
+.section h2::after {
+  background: linear-gradient(90deg, var(--gold), var(--gold-deep));
+  box-shadow: 0 0 12px rgba(232, 200, 126, 0.45);
+}
+
+/* 标签与技能 chip：金色 */
+.tag {
+  color: var(--gold);
+  background: var(--gold-soft);
+  border: 1px solid rgba(232, 200, 126, 0.32);
+}
+
+.chip {
+  color: var(--gold);
+  background: var(--gold-soft);
+  border-color: rgba(232, 200, 126, 0.32);
+}
+
+/* 小工具外框：更轻巧 */
+.tools-box {
+  padding: 22px 20px;
+  background: rgba(232, 200, 126, 0.04);
+  border: 1px solid rgba(232, 200, 126, 0.18);
+  border-radius: 14px;
+}
+
+/* 作品集卡片：金色描边与光晕 */
+.featured-card {
+  border-color: rgba(232, 200, 126, 0.42);
+  box-shadow: 0 18px 48px rgba(232, 200, 126, 0.08);
+}
+
+.featured-card:hover {
+  border-color: rgba(232, 200, 126, 0.65);
+  box-shadow: 0 22px 54px rgba(232, 200, 126, 0.14);
+}
+
+.card:hover {
+  border-color: rgba(232, 200, 126, 0.45);
+}
+
+/* 链接与 CTA 文字：金色 */
+.card-cta,
+.card-link-btn,
+.footer-links a:hover,
+.contact-value {
+  color: var(--gold);
+}
+
+.card-link-btn {
+  background: var(--gold-soft);
+  border-color: rgba(232, 200, 126, 0.35);
+}
+
+.card-link-btn:hover {
+  color: #241a08;
+  background: linear-gradient(135deg, #f2d68a, #c9a45c);
+}
+
+/* 滚动渐显动画 */
+.reveal {
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.reveal-init {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.reveal.reveal-show {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 820px) {
+  .tools-box {
+    padding: 16px 12px;
+  }
+}

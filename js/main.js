@@ -149,3 +149,24 @@ form.querySelectorAll("input, textarea").forEach((input) => {
   });
 });
 }
+
+// ===== 6. 滚动渐显动画（页面更自然灵动） =====
+if ("IntersectionObserver" in window) {
+  const revealEls = document.querySelectorAll(".reveal");
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("reveal-show");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+
+  revealEls.forEach((el) => {
+    el.classList.add("reveal-init");
+    revealObserver.observe(el);
+  });
+}
