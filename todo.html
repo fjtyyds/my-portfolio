@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>待办清单应用 · 九剑</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/todo.css">
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">九剑<span class="logo-dot">.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html#home">首页</a></li>
+        <li><a href="index.html#about">关于我</a></li>
+        <li><a href="index.html#projects">我的项目</a></li>
+        <li><a href="index.html#contact">联系我</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 页面主体内容 -->
+  <main>
+    <section class="todo-section">
+      <div class="todo-header">
+        <h1>待办清单</h1>
+        <p>添加、勾选、删除任务，数据会自动保存在本地浏览器中，关闭页面也不会丢失。</p>
+      </div>
+
+      <div class="todo-app">
+        <!-- 添加任务 -->
+        <form class="todo-form" id="todo-form" autocomplete="off">
+          <input type="text" id="todo-input" placeholder="准备做点什么？比如：学习 HTML 两小时" maxlength="100" required>
+          <button type="submit" class="btn add-btn">添加</button>
+        </form>
+
+        <!-- 筛选 + 批量操作 -->
+        <div class="todo-toolbar">
+          <div class="todo-filters">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">全部</button>
+            <button class="filter-btn" type="button" data-filter="active" aria-pressed="false">进行中</button>
+            <button class="filter-btn" type="button" data-filter="completed" aria-pressed="false">已完成</button>
+          </div>
+          <button class="clear-btn" type="button" id="clear-completed">清除已完成</button>
+        </div>
+
+        <!-- 任务列表 -->
+        <ul class="todo-list" id="todo-list"></ul>
+
+        <!-- 空状态提示 -->
+        <p class="empty-state" id="empty-state" hidden>还没有任务，先添加一件小事吧 🎯</p>
+
+        <!-- 底部统计 -->
+        <div class="todo-footer">
+          <span id="todo-count">0 项待完成</span>
+          <span class="save-hint">自动保存到本地</span>
+        </div>
+      </div>
+
+      <p class="back-link"><a href="index.html#projects">← 返回作品集</a></p>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer>
+    <p>© <span id="year"></span> 九剑 · 用代码记录成长</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/todo.js"></script>
+</body>
+</html>

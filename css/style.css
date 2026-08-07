@@ -252,6 +252,21 @@ header.scrolled {
   border-radius: 999px;
 }
 
+/* 整张卡片可点击（跳转到项目页面） */
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card-cta {
+  display: block;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 /* ===== 联系区 ===== */
 #contact {
   max-width: none; /* 让联系区横跨整个页面宽度 */

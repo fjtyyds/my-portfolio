@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>毛毛 · 个人作品集</title>
+  <title>九剑 · 个人作品集</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <!-- 顶部导航栏 -->
   <header>
     <nav class="navbar">
-      <a href="#home" class="logo">毛毛<span class="logo-dot">.</span></a>
+      <a href="#home" class="logo">九剑<span class="logo-dot">.</span></a>
       <button class="menu-toggle" id="menu-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-menu">
         <span></span>
         <span></span>
@@ -30,7 +30,7 @@
     <!-- 英雄区：名字 + 自我介绍 + 按钮 -->
     <section id="home" class="hero">
       <p class="hero-tagline">你好，我是</p>
-      <h1>毛毛</h1>
+      <h1>九剑</h1>
       <p class="hero-subtitle">一名正在学习前端开发的初学者，喜欢用 HTML、CSS 和 JavaScript 把想法变成看得见的网页。目前正在打造自己的第一份作品集，希望在这里记录我的成长。</p>
       <a href="#projects" class="btn">查看我的项目</a>
     </section>
@@ -45,18 +45,20 @@
     <section id="projects" class="section">
       <h2>我的项目</h2>
       <div class="projects-grid">
-        <article class="card">
+        <a class="card card-link" href="todo.html">
           <div class="card-icon">📝</div>
           <h3>待办清单应用</h3>
           <p>一个可以添加、勾选和删除任务的待办清单，用本地存储记住你的记录，练习 DOM 操作和数组处理。</p>
           <span class="tag">HTML / CSS / JavaScript</span>
-        </article>
-        <article class="card">
+          <span class="card-cta">打开应用 →</span>
+        </a>
+        <a class="card card-link" href="weather.html">
           <div class="card-icon">🌤️</div>
           <h3>天气查询小工具</h3>
-          <p>输入城市名称就能查看当地实时天气，学习如何调用公开 API，并把拿到的数据展示在页面上。</p>
+          <p>输入城市名称或使用定位，就能查看当地实时天气和未来 7 天预报，学习如何调用公开 API 并把数据展示在页面上。</p>
           <span class="tag">JavaScript / API</span>
-        </article>
+          <span class="card-cta">打开应用 →</span>
+        </a>
         <article class="card">
           <div class="card-icon">📖</div>
           <h3>个人日记本</h3>
@@ -85,7 +87,7 @@
         <div class="contact-item">
           <span class="contact-icon">💬</span>
           <span class="contact-label">微信</span>
-          <span class="contact-value">你的微信号（待补充）</span>
+          <span class="contact-value">13033333333</span>
         </div>
       </div>
 
@@ -116,7 +118,7 @@
 
   <!-- 页脚 -->
   <footer>
-    <p>© <span id="year"></span> 毛毛 · 用代码记录成长</p>
+    <p>© <span id="year"></span> 九剑 · 用代码记录成长</p>
   </footer>
 
   <script src="js/main.js"></script>

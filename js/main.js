@@ -16,10 +16,15 @@ menuToggle.addEventListener("click", () => {
 // ===== 3. 点击导航链接平滑滚动，移动端同时关闭菜单 =====
 document.querySelectorAll(".nav-links a").forEach((link) => {
   link.addEventListener("click", (event) => {
-    event.preventDefault();
-    const target = document.querySelector(link.getAttribute("href"));
-    if (target) {
-      target.scrollIntoView({ behavior: "smooth" });
+    const href = link.getAttribute("href");
+
+    // 站内锚点（#开头）才平滑滚动；跨页面链接（如项目子页面）正常跳转
+    if (href && href.startsWith("#")) {
+      event.preventDefault();
+      const target = document.querySelector(href);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+      }
     }
 
     // 移动端点击后收起菜单
@@ -38,10 +43,17 @@ window.addEventListener("scroll", () => {
 
 // ===== 5. 联系表单校验（先不做真实发送） =====
 const form = document.getElementById("contact-form");
-const successMsg = document.getElementById("form-success");
-const errorMsg = document.getElementById("form-error");
-const submitBtn = document.getElementById("submit-btn");
-const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+// 项目子页面没有联系表单，这里直接跳过，避免报错
+if (form) {
+  initContactForm(form);
+}
+
+function initContactForm(form) {
+  const successMsg = document.getElementById("form-success");
+  const errorMsg = document.getElementById("form-error");
+  const submitBtn = document.getElementById("submit-btn");
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function showError(input, errorEl, message) {
   input.classList.add("invalid");
@@ -136,3 +148,4 @@ form.querySelectorAll("input, textarea").forEach((input) => {
     }
   });
 });
+}
