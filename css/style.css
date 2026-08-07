@@ -562,22 +562,6 @@ footer {
   background: radial-gradient(circle, #a78bfa, transparent 70%);
 }
 
-.hero-badge {
-  width: 92px;
-  height: 92px;
-  margin: 0 auto 26px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2.4rem;
-  font-weight: 800;
-  color: var(--accent);
-  background: linear-gradient(160deg, rgba(56, 189, 248, 0.14), rgba(56, 189, 248, 0.04));
-  border: 1px solid rgba(56, 189, 248, 0.4);
-  border-radius: 50%;
-  box-shadow: 0 0 0 8px rgba(56, 189, 248, 0.06), 0 14px 34px rgba(56, 189, 248, 0.18);
-}
-
 .hero-tagline {
   letter-spacing: 6px;
 }
@@ -658,6 +642,18 @@ footer {
 .project-group-title {
   font-size: 1.05rem;
   letter-spacing: 3px;
+}
+
+/* 小工具：独立外框 */
+.tools-box {
+  padding: 36px 30px 32px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.tools-box .project-group-title {
+  margin-bottom: 24px;
 }
 
 .featured-group {
@@ -776,6 +772,10 @@ footer {
 
   .about-text p {
     text-align: center;
+  }
+
+  .tools-box {
+    padding: 26px 18px 22px;
   }
 
   .featured-body {
