@@ -19,7 +19,8 @@
       <ul class="nav-links" id="nav-menu">
         <li><a href="#home">首页</a></li>
         <li><a href="#about">关于我</a></li>
-        <li><a href="#projects">作品集</a></li>
+        <li><a href="#tools">小工具</a></li>
+        <li><a href="#portfolio">作品集</a></li>
         <li><a href="#contact">联系我</a></li>
       </ul>
     </nav>
@@ -35,7 +36,7 @@
       <h1>九剑</h1>
       <p class="hero-subtitle">一名正在学习前端开发的初学者，喜欢用 HTML、CSS 和 JavaScript 把想法变成看得见的网页。目前正在打造自己的第一份作品集，希望在这里记录我的成长。</p>
       <div class="hero-actions">
-        <a href="#projects" class="btn">查看作品集</a>
+      <a href="#portfolio" class="btn">查看作品集</a>
         <a href="#contact" class="btn btn-ghost">联系我</a>
       </div>
     </section>
@@ -57,13 +58,10 @@
       </div>
     </section>
 
-    <!-- 项目展示区：小工具 + 作品集 -->
-    <section id="projects" class="section">
-      <h2>作品集</h2>
-
-      <!-- 小工具 -->
-      <div class="project-group tools-box">
-        <h3 class="project-group-title">小工具</h3>
+    <!-- 小工具区 -->
+    <section id="tools" class="section">
+      <h2>小工具</h2>
+      <div class="tools-box">
         <div class="projects-grid">
           <a class="card card-link" href="todo.html">
             <div class="card-icon">📝</div>
@@ -81,25 +79,25 @@
           </a>
         </div>
       </div>
+    </section>
 
-      <!-- 作品集 -->
-      <div class="featured-group">
-        <article class="card featured-card">
-          <span class="featured-badge">作品集</span>
-          <div class="featured-body">
-            <div class="card-icon">🌐</div>
-            <div class="featured-content">
-              <h3>个人作品集网站</h3>
-              <p>你现在看到的这个网站，用 HTML、CSS 和 JavaScript 从零搭建，通过 GitHub Actions 自动部署到 GitHub Pages，包含小工具、项目展示和联系表单。</p>
-              <span class="tag">HTML / CSS / JavaScript / GitHub Pages</span>
-              <div class="card-links">
-                <a class="card-link-btn" href="https://github.com/fjtyyds/my-portfolio" target="_blank" rel="noopener">GitHub 仓库 →</a>
-                <a class="card-link-btn" href="https://fjtyyds.github.io/my-portfolio/" target="_blank" rel="noopener">在线预览 →</a>
-              </div>
+    <!-- 作品集区 -->
+    <section id="portfolio" class="section">
+      <h2>作品集</h2>
+      <article class="card featured-card">
+        <div class="featured-body">
+          <div class="card-icon">🌐</div>
+          <div class="featured-content">
+            <h3>个人作品集网站</h3>
+            <p>你现在看到的这个网站，用 HTML、CSS 和 JavaScript 从零搭建，通过 GitHub Actions 自动部署到 GitHub Pages，包含小工具、项目展示和联系表单。</p>
+            <span class="tag">HTML / CSS / JavaScript / GitHub Pages</span>
+            <div class="card-links">
+              <a class="card-link-btn" href="https://github.com/fjtyyds/my-portfolio" target="_blank" rel="noopener">GitHub 仓库 →</a>
+              <a class="card-link-btn" href="https://fjtyyds.github.io/my-portfolio/" target="_blank" rel="noopener">在线预览 →</a>
             </div>
           </div>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
     <!-- 联系区 -->
@@ -155,7 +153,8 @@
     <div class="footer-links">
       <a href="#home">首页</a>
       <a href="#about">关于我</a>
-      <a href="#projects">作品集</a>
+      <a href="#tools">小工具</a>
+      <a href="#portfolio">作品集</a>
       <a href="#contact">联系我</a>
     </div>
     <p>© <span id="year"></span> 九剑 · 用代码记录成长</p>
